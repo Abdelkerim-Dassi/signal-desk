@@ -79,8 +79,8 @@ export const STORIES: Story[] = [
 export type SocialId = 'tiktok' | 'instagram' | 'youtube' | 'facebook' | 'telegram'
 
 export const SOCIALS: { id: SocialId; name: string; url: string }[] = [
-  { id: 'tiktok', name: 'TikTok', url: 'https://www.tiktok.com/@getqirat_app' },
-  { id: 'instagram', name: 'Instagram', url: 'https://www.instagram.com/getqirat' },
+  { id: 'tiktok', name: 'TikTok', url: 'https://www.tiktok.com/@qirat.tn' },
+  { id: 'instagram', name: 'Instagram', url: 'https://www.instagram.com/qirat.tn' },
   { id: 'youtube', name: 'YouTube', url: 'https://www.youtube.com/@getqirat' },
   { id: 'facebook', name: 'Facebook', url: 'https://www.facebook.com/profile.php?id=61595670264268' },
   { id: 'telegram', name: 'Telegram', url: 'https://t.me/getqirat' },
